@@ -12,9 +12,10 @@ function language(english){
  $('#lang').setAttribute('aria-label',en?'切换到中文':'Switch to English');
  shots.forEach((el,i)=>{
   const img=el.querySelector('img');
-  img.src='media/'+(en?'en':'zh')+(i+1)+'.webp';
+  img.src='media/'+(en?'en':'zh')+(i+1)+'.webp?v=32';
   img.alt=el.querySelector('strong').textContent;
  });
+ movie.poster=shots[0].querySelector('img').src;
  msg.textContent='';
 }
 const query=new URL(location.href);
