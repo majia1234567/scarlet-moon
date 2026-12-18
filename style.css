@@ -74,7 +74,7 @@ dialog{border:0;padding:0;max-height:none;max-width:none;background:none;overflo
 dialog::backdrop{background:#01060bf2}
 body:has(dialog[open]){overflow:hidden}
 #viewer video,#photo img{width:auto;max-width:91vw;max-height:78vh;max-height:78dvh;display:block;margin:auto;object-fit:contain}
-#viewer video{height:80dvh;aspect-ratio:886/1920;background:#000}
+#viewer video{height:80dvh;aspect-ratio:432/840;background:#000}
 [hidden],#viewer [hidden]{display:none}
 #close{position:absolute;top:-49px;right:0;font:27px Arial}
 .details{justify-content:space-between;margin-top:10px;font:18px var(--serif)}
